@@ -16,8 +16,8 @@ jobs:
 
       - name: Extract source
         run: |
-          unzip -q Geometrize2GD-android-fix3.zip -d source
-
+          unzip -q Geometrize2GD-android-fix4.zip -d source
+          
       - name: Build mod
         id: build
         uses: geode-sdk/build-geode-mod@main
