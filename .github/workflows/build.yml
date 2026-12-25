@@ -16,7 +16,7 @@ jobs:
 
       - name: Extract source
         run: |
-          unzip -q Geometrize2GD-android-fix2.zip -d source
+          unzip -q Geometrize2GD-android-fix3.zip -d source
 
       - name: Build mod
         id: build
